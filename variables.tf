@@ -11,7 +11,5 @@ variable "sg_name" {
 }
 
 variable "vpc_id" {
-    description = "The ID of the VPC to peer with"
     type        = string
-    default     = ""
 }
